@@ -1,0 +1,22 @@
+# Maven
+target/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Synthetic demo data (generate it locally when you want it)
+data/sample_results.csv
+
+# OS / logs
+*.log
+.DS_Store
