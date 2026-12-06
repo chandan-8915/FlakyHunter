@@ -2,7 +2,7 @@
 
 **A flaky-test detection platform.** A Selenium + TestNG suite runs every test many times against the same build, records each execution, and a Python/ML pipeline works out which tests can't be trusted, why they fail, and which are likely to fail next. A GitHub Actions workflow repeats this on a schedule and publishes a live dashboard to GitHub Pages.
 
-**Live dashboard:** https://khushi-jha11.github.io/FlakyHunter/
+**Live dashboard:** https://chandan-8915.github.io/FlakyHunter/
 
 ## The problem
 
